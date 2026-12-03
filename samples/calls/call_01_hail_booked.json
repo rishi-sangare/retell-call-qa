@@ -1,0 +1,1025 @@
+{
+ "call_id": "call_01_hail_booked",
+ "agent_id": "agent_demo_ridgeline",
+ "call_status": "ended",
+ "start_timestamp": 1764950400000,
+ "end_timestamp": 1764950479505,
+ "transcript": "Agent: Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?\nUser: Hi, yeah, we had that hail storm Tuesday and I think some shingles came off.\nAgent: Oh no, sorry to hear that. Are you the homeowner?\nUser: Yes, it's my house.\nAgent: Got it. Is there any active leak or water coming in right now?\nUser: No leak, just shingles in the yard.\nAgent: Okay, good. Have you opened an insurance claim yet, or would you like us to look first?\nUser: Not yet, I wanted someone to look at it first.\nAgent: That makes sense. We do a free roof inspection and give you a written report you can use with your adjuster. What's the property address?\nUser: It's 42 Maple Street in Hamden.\nAgent: Thanks. I have Thursday morning at 10 am or Friday afternoon at 2 pm. Which works better?\nUser: Thursday at 10 is good.\nAgent: Perfect. Just to confirm, we have you for Thursday at 10 am at 42 Maple Street in Hamden. Our inspector will call when he's on the way. Anything else I can help with?\nUser: No, that's it, thanks.\nAgent: Thanks, have a great day.",
+ "transcript_object": [
+  {
+   "role": "agent",
+   "content": "Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?",
+   "words": [
+    {
+     "word": "Thanks",
+     "start": 0.4,
+     "end": 0.83
+    },
+    {
+     "word": "for",
+     "start": 0.87,
+     "end": 1.165
+    },
+    {
+     "word": "calling",
+     "start": 1.205,
+     "end": 1.68
+    },
+    {
+     "word": "Ridgeline",
+     "start": 1.72,
+     "end": 2.285
+    },
+    {
+     "word": "Roofing,",
+     "start": 2.325,
+     "end": 2.8
+    },
+    {
+     "word": "this",
+     "start": 2.84,
+     "end": 3.18
+    },
+    {
+     "word": "is",
+     "start": 3.22,
+     "end": 3.47
+    },
+    {
+     "word": "Ava.",
+     "start": 3.51,
+     "end": 3.805
+    },
+    {
+     "word": "How",
+     "start": 3.845,
+     "end": 4.14
+    },
+    {
+     "word": "can",
+     "start": 4.18,
+     "end": 4.475
+    },
+    {
+     "word": "I",
+     "start": 4.515,
+     "end": 4.72
+    },
+    {
+     "word": "help",
+     "start": 4.76,
+     "end": 5.1
+    },
+    {
+     "word": "you",
+     "start": 5.14,
+     "end": 5.435
+    },
+    {
+     "word": "today?",
+     "start": 5.475,
+     "end": 5.86
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Hi, yeah, we had that hail storm Tuesday and I think some shingles came off.",
+   "words": [
+    {
+     "word": "Hi,",
+     "start": 6.46,
+     "end": 6.71
+    },
+    {
+     "word": "yeah,",
+     "start": 6.75,
+     "end": 7.09
+    },
+    {
+     "word": "we",
+     "start": 7.13,
+     "end": 7.38
+    },
+    {
+     "word": "had",
+     "start": 7.42,
+     "end": 7.715
+    },
+    {
+     "word": "that",
+     "start": 7.755,
+     "end": 8.095
+    },
+    {
+     "word": "hail",
+     "start": 8.135,
+     "end": 8.475
+    },
+    {
+     "word": "storm",
+     "start": 8.515,
+     "end": 8.9
+    },
+    {
+     "word": "Tuesday",
+     "start": 8.94,
+     "end": 9.415
+    },
+    {
+     "word": "and",
+     "start": 9.455,
+     "end": 9.75
+    },
+    {
+     "word": "I",
+     "start": 9.79,
+     "end": 9.995
+    },
+    {
+     "word": "think",
+     "start": 10.035,
+     "end": 10.42
+    },
+    {
+     "word": "some",
+     "start": 10.46,
+     "end": 10.8
+    },
+    {
+     "word": "shingles",
+     "start": 10.84,
+     "end": 11.36
+    },
+    {
+     "word": "came",
+     "start": 11.4,
+     "end": 11.74
+    },
+    {
+     "word": "off.",
+     "start": 11.78,
+     "end": 12.075
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Oh no, sorry to hear that. Are you the homeowner?",
+   "words": [
+    {
+     "word": "Oh",
+     "start": 12.775,
+     "end": 13.025
+    },
+    {
+     "word": "no,",
+     "start": 13.065,
+     "end": 13.315
+    },
+    {
+     "word": "sorry",
+     "start": 13.355,
+     "end": 13.74
+    },
+    {
+     "word": "to",
+     "start": 13.78,
+     "end": 14.03
+    },
+    {
+     "word": "hear",
+     "start": 14.07,
+     "end": 14.41
+    },
+    {
+     "word": "that.",
+     "start": 14.45,
+     "end": 14.79
+    },
+    {
+     "word": "Are",
+     "start": 14.83,
+     "end": 15.125
+    },
+    {
+     "word": "you",
+     "start": 15.165,
+     "end": 15.46
+    },
+    {
+     "word": "the",
+     "start": 15.5,
+     "end": 15.795
+    },
+    {
+     "word": "homeowner?",
+     "start": 15.835,
+     "end": 16.4
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Yes, it's my house.",
+   "words": [
+    {
+     "word": "Yes,",
+     "start": 16.9,
+     "end": 17.195
+    },
+    {
+     "word": "it's",
+     "start": 17.235,
+     "end": 17.53
+    },
+    {
+     "word": "my",
+     "start": 17.57,
+     "end": 17.82
+    },
+    {
+     "word": "house.",
+     "start": 17.86,
+     "end": 18.245
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Got it. Is there any active leak or water coming in right now?",
+   "words": [
+    {
+     "word": "Got",
+     "start": 18.845,
+     "end": 19.14
+    },
+    {
+     "word": "it.",
+     "start": 19.18,
+     "end": 19.43
+    },
+    {
+     "word": "Is",
+     "start": 19.47,
+     "end": 19.72
+    },
+    {
+     "word": "there",
+     "start": 19.76,
+     "end": 20.145
+    },
+    {
+     "word": "any",
+     "start": 20.185,
+     "end": 20.48
+    },
+    {
+     "word": "active",
+     "start": 20.52,
+     "end": 20.95
+    },
+    {
+     "word": "leak",
+     "start": 20.99,
+     "end": 21.33
+    },
+    {
+     "word": "or",
+     "start": 21.37,
+     "end": 21.62
+    },
+    {
+     "word": "water",
+     "start": 21.66,
+     "end": 22.045
+    },
+    {
+     "word": "coming",
+     "start": 22.085,
+     "end": 22.515
+    },
+    {
+     "word": "in",
+     "start": 22.555,
+     "end": 22.805
+    },
+    {
+     "word": "right",
+     "start": 22.845,
+     "end": 23.23
+    },
+    {
+     "word": "now?",
+     "start": 23.27,
+     "end": 23.565
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "No leak, just shingles in the yard.",
+   "words": [
+    {
+     "word": "No",
+     "start": 24.165,
+     "end": 24.415
+    },
+    {
+     "word": "leak,",
+     "start": 24.455,
+     "end": 24.795
+    },
+    {
+     "word": "just",
+     "start": 24.835,
+     "end": 25.175
+    },
+    {
+     "word": "shingles",
+     "start": 25.215,
+     "end": 25.735
+    },
+    {
+     "word": "in",
+     "start": 25.775,
+     "end": 26.025
+    },
+    {
+     "word": "the",
+     "start": 26.065,
+     "end": 26.36
+    },
+    {
+     "word": "yard.",
+     "start": 26.4,
+     "end": 26.74
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Okay, good. Have you opened an insurance claim yet, or would you like us to look first?",
+   "words": [
+    {
+     "word": "Okay,",
+     "start": 27.54,
+     "end": 27.88
+    },
+    {
+     "word": "good.",
+     "start": 27.92,
+     "end": 28.26
+    },
+    {
+     "word": "Have",
+     "start": 28.3,
+     "end": 28.64
+    },
+    {
+     "word": "you",
+     "start": 28.68,
+     "end": 28.975
+    },
+    {
+     "word": "opened",
+     "start": 29.015,
+     "end": 29.445
+    },
+    {
+     "word": "an",
+     "start": 29.485,
+     "end": 29.735
+    },
+    {
+     "word": "insurance",
+     "start": 29.775,
+     "end": 30.34
+    },
+    {
+     "word": "claim",
+     "start": 30.38,
+     "end": 30.765
+    },
+    {
+     "word": "yet,",
+     "start": 30.805,
+     "end": 31.1
+    },
+    {
+     "word": "or",
+     "start": 31.14,
+     "end": 31.39
+    },
+    {
+     "word": "would",
+     "start": 31.43,
+     "end": 31.815
+    },
+    {
+     "word": "you",
+     "start": 31.855,
+     "end": 32.15
+    },
+    {
+     "word": "like",
+     "start": 32.19,
+     "end": 32.53
+    },
+    {
+     "word": "us",
+     "start": 32.57,
+     "end": 32.82
+    },
+    {
+     "word": "to",
+     "start": 32.86,
+     "end": 33.11
+    },
+    {
+     "word": "look",
+     "start": 33.15,
+     "end": 33.49
+    },
+    {
+     "word": "first?",
+     "start": 33.53,
+     "end": 33.915
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Not yet, I wanted someone to look at it first.",
+   "words": [
+    {
+     "word": "Not",
+     "start": 34.615,
+     "end": 34.91
+    },
+    {
+     "word": "yet,",
+     "start": 34.95,
+     "end": 35.245
+    },
+    {
+     "word": "I",
+     "start": 35.285,
+     "end": 35.49
+    },
+    {
+     "word": "wanted",
+     "start": 35.53,
+     "end": 35.96
+    },
+    {
+     "word": "someone",
+     "start": 36.0,
+     "end": 36.475
+    },
+    {
+     "word": "to",
+     "start": 36.515,
+     "end": 36.765
+    },
+    {
+     "word": "look",
+     "start": 36.805,
+     "end": 37.145
+    },
+    {
+     "word": "at",
+     "start": 37.185,
+     "end": 37.435
+    },
+    {
+     "word": "it",
+     "start": 37.475,
+     "end": 37.725
+    },
+    {
+     "word": "first.",
+     "start": 37.765,
+     "end": 38.15
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "That makes sense. We do a free roof inspection and give you a written report you can use with your adjuster. What's the property address?",
+   "words": [
+    {
+     "word": "That",
+     "start": 38.85,
+     "end": 39.19
+    },
+    {
+     "word": "makes",
+     "start": 39.23,
+     "end": 39.615
+    },
+    {
+     "word": "sense.",
+     "start": 39.655,
+     "end": 40.04
+    },
+    {
+     "word": "We",
+     "start": 40.08,
+     "end": 40.33
+    },
+    {
+     "word": "do",
+     "start": 40.37,
+     "end": 40.62
+    },
+    {
+     "word": "a",
+     "start": 40.66,
+     "end": 40.865
+    },
+    {
+     "word": "free",
+     "start": 40.905,
+     "end": 41.245
+    },
+    {
+     "word": "roof",
+     "start": 41.285,
+     "end": 41.625
+    },
+    {
+     "word": "inspection",
+     "start": 41.665,
+     "end": 42.275
+    },
+    {
+     "word": "and",
+     "start": 42.315,
+     "end": 42.61
+    },
+    {
+     "word": "give",
+     "start": 42.65,
+     "end": 42.99
+    },
+    {
+     "word": "you",
+     "start": 43.03,
+     "end": 43.325
+    },
+    {
+     "word": "a",
+     "start": 43.365,
+     "end": 43.57
+    },
+    {
+     "word": "written",
+     "start": 43.61,
+     "end": 44.085
+    },
+    {
+     "word": "report",
+     "start": 44.125,
+     "end": 44.555
+    },
+    {
+     "word": "you",
+     "start": 44.595,
+     "end": 44.89
+    },
+    {
+     "word": "can",
+     "start": 44.93,
+     "end": 45.225
+    },
+    {
+     "word": "use",
+     "start": 45.265,
+     "end": 45.56
+    },
+    {
+     "word": "with",
+     "start": 45.6,
+     "end": 45.94
+    },
+    {
+     "word": "your",
+     "start": 45.98,
+     "end": 46.32
+    },
+    {
+     "word": "adjuster.",
+     "start": 46.36,
+     "end": 46.88
+    },
+    {
+     "word": "What's",
+     "start": 46.92,
+     "end": 47.305
+    },
+    {
+     "word": "the",
+     "start": 47.345,
+     "end": 47.64
+    },
+    {
+     "word": "property",
+     "start": 47.68,
+     "end": 48.2
+    },
+    {
+     "word": "address?",
+     "start": 48.24,
+     "end": 48.715
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "It's 42 Maple Street in Hamden.",
+   "words": [
+    {
+     "word": "It's",
+     "start": 49.315,
+     "end": 49.61
+    },
+    {
+     "word": "42",
+     "start": 49.65,
+     "end": 49.9
+    },
+    {
+     "word": "Maple",
+     "start": 49.94,
+     "end": 50.325
+    },
+    {
+     "word": "Street",
+     "start": 50.365,
+     "end": 50.795
+    },
+    {
+     "word": "in",
+     "start": 50.835,
+     "end": 51.085
+    },
+    {
+     "word": "Hamden.",
+     "start": 51.125,
+     "end": 51.555
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Thanks. I have Thursday morning at 10 am or Friday afternoon at 2 pm. Which works better?",
+   "words": [
+    {
+     "word": "Thanks.",
+     "start": 52.455,
+     "end": 52.885
+    },
+    {
+     "word": "I",
+     "start": 52.925,
+     "end": 53.13
+    },
+    {
+     "word": "have",
+     "start": 53.17,
+     "end": 53.51
+    },
+    {
+     "word": "Thursday",
+     "start": 53.55,
+     "end": 54.07
+    },
+    {
+     "word": "morning",
+     "start": 54.11,
+     "end": 54.585
+    },
+    {
+     "word": "at",
+     "start": 54.625,
+     "end": 54.875
+    },
+    {
+     "word": "10",
+     "start": 54.915,
+     "end": 55.165
+    },
+    {
+     "word": "am",
+     "start": 55.205,
+     "end": 55.455
+    },
+    {
+     "word": "or",
+     "start": 55.495,
+     "end": 55.745
+    },
+    {
+     "word": "Friday",
+     "start": 55.785,
+     "end": 56.215
+    },
+    {
+     "word": "afternoon",
+     "start": 56.255,
+     "end": 56.82
+    },
+    {
+     "word": "at",
+     "start": 56.86,
+     "end": 57.11
+    },
+    {
+     "word": "2",
+     "start": 57.15,
+     "end": 57.355
+    },
+    {
+     "word": "pm.",
+     "start": 57.395,
+     "end": 57.645
+    },
+    {
+     "word": "Which",
+     "start": 57.685,
+     "end": 58.07
+    },
+    {
+     "word": "works",
+     "start": 58.11,
+     "end": 58.495
+    },
+    {
+     "word": "better?",
+     "start": 58.535,
+     "end": 58.965
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Thursday at 10 is good.",
+   "words": [
+    {
+     "word": "Thursday",
+     "start": 59.765,
+     "end": 60.285
+    },
+    {
+     "word": "at",
+     "start": 60.325,
+     "end": 60.575
+    },
+    {
+     "word": "10",
+     "start": 60.615,
+     "end": 60.865
+    },
+    {
+     "word": "is",
+     "start": 60.905,
+     "end": 61.155
+    },
+    {
+     "word": "good.",
+     "start": 61.195,
+     "end": 61.535
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Perfect. Just to confirm, we have you for Thursday at 10 am at 42 Maple Street in Hamden. Our inspector will call when he's on the way. Anything else I can help with?",
+   "words": [
+    {
+     "word": "Perfect.",
+     "start": 62.135,
+     "end": 62.61
+    },
+    {
+     "word": "Just",
+     "start": 62.65,
+     "end": 62.99
+    },
+    {
+     "word": "to",
+     "start": 63.03,
+     "end": 63.28
+    },
+    {
+     "word": "confirm,",
+     "start": 63.32,
+     "end": 63.795
+    },
+    {
+     "word": "we",
+     "start": 63.835,
+     "end": 64.085
+    },
+    {
+     "word": "have",
+     "start": 64.125,
+     "end": 64.465
+    },
+    {
+     "word": "you",
+     "start": 64.505,
+     "end": 64.8
+    },
+    {
+     "word": "for",
+     "start": 64.84,
+     "end": 65.135
+    },
+    {
+     "word": "Thursday",
+     "start": 65.175,
+     "end": 65.695
+    },
+    {
+     "word": "at",
+     "start": 65.735,
+     "end": 65.985
+    },
+    {
+     "word": "10",
+     "start": 66.025,
+     "end": 66.275
+    },
+    {
+     "word": "am",
+     "start": 66.315,
+     "end": 66.565
+    },
+    {
+     "word": "at",
+     "start": 66.605,
+     "end": 66.855
+    },
+    {
+     "word": "42",
+     "start": 66.895,
+     "end": 67.145
+    },
+    {
+     "word": "Maple",
+     "start": 67.185,
+     "end": 67.57
+    },
+    {
+     "word": "Street",
+     "start": 67.61,
+     "end": 68.04
+    },
+    {
+     "word": "in",
+     "start": 68.08,
+     "end": 68.33
+    },
+    {
+     "word": "Hamden.",
+     "start": 68.37,
+     "end": 68.8
+    },
+    {
+     "word": "Our",
+     "start": 68.84,
+     "end": 69.135
+    },
+    {
+     "word": "inspector",
+     "start": 69.175,
+     "end": 69.74
+    },
+    {
+     "word": "will",
+     "start": 69.78,
+     "end": 70.12
+    },
+    {
+     "word": "call",
+     "start": 70.16,
+     "end": 70.5
+    },
+    {
+     "word": "when",
+     "start": 70.54,
+     "end": 70.88
+    },
+    {
+     "word": "he's",
+     "start": 70.92,
+     "end": 71.215
+    },
+    {
+     "word": "on",
+     "start": 71.255,
+     "end": 71.505
+    },
+    {
+     "word": "the",
+     "start": 71.545,
+     "end": 71.84
+    },
+    {
+     "word": "way.",
+     "start": 71.88,
+     "end": 72.175
+    },
+    {
+     "word": "Anything",
+     "start": 72.215,
+     "end": 72.735
+    },
+    {
+     "word": "else",
+     "start": 72.775,
+     "end": 73.115
+    },
+    {
+     "word": "I",
+     "start": 73.155,
+     "end": 73.36
+    },
+    {
+     "word": "can",
+     "start": 73.4,
+     "end": 73.695
+    },
+    {
+     "word": "help",
+     "start": 73.735,
+     "end": 74.075
+    },
+    {
+     "word": "with?",
+     "start": 74.115,
+     "end": 74.455
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "No, that's it, thanks.",
+   "words": [
+    {
+     "word": "No,",
+     "start": 74.955,
+     "end": 75.205
+    },
+    {
+     "word": "that's",
+     "start": 75.245,
+     "end": 75.63
+    },
+    {
+     "word": "it,",
+     "start": 75.67,
+     "end": 75.92
+    },
+    {
+     "word": "thanks.",
+     "start": 75.96,
+     "end": 76.39
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Thanks, have a great day.",
+   "words": [
+    {
+     "word": "Thanks,",
+     "start": 76.89,
+     "end": 77.32
+    },
+    {
+     "word": "have",
+     "start": 77.36,
+     "end": 77.7
+    },
+    {
+     "word": "a",
+     "start": 77.74,
+     "end": 77.945
+    },
+    {
+     "word": "great",
+     "start": 77.985,
+     "end": 78.37
+    },
+    {
+     "word": "day.",
+     "start": 78.41,
+     "end": 78.705
+    }
+   ]
+  }
+ ]
+}

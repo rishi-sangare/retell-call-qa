@@ -1,0 +1,73 @@
+{
+  "name": "Residential roofing: inbound sales call",
+  "note": "Edit the phrases to match your own script. Each step's phrases are regular expressions, case-insensitive.",
+  "steps": [
+    {
+      "id": "greeting",
+      "label": "Says the company name in the opening",
+      "weight": 5,
+      "within_first_agent_turns": 1,
+      "agent_says": ["thanks for calling \\w+", "this is \\w+ (with|from|at) \\w+", "roofing"]
+    },
+    {
+      "id": "reason",
+      "label": "Finds out why they're calling",
+      "weight": 10,
+      "within_first_agent_turns": 2,
+      "agent_says": ["what's going on", "how can i help", "what can i help", "tell me (a bit )?(more )?about", "what prompted", "repair or (a )?replacement"]
+    },
+    {
+      "id": "homeowner",
+      "label": "Confirms they own the home",
+      "weight": 10,
+      "agent_says": ["(are you|you're) the (home)?owner", "do you own", "own the (home|house|property)"]
+    },
+    {
+      "id": "address",
+      "label": "Asks for the property address or zip",
+      "weight": 10,
+      "agent_says": ["address", "zip( code)?", "what town", "where is the (home|house|property)"]
+    },
+    {
+      "id": "urgency",
+      "label": "Checks for an active leak or damage",
+      "weight": 10,
+      "agent_says": ["(any|an) (active )?leak", "water (coming in|inside|stains?)", "is it leaking", "damage inside"]
+    },
+    {
+      "id": "insurance",
+      "label": "Asks about insurance when storm or hail damage comes up",
+      "weight": 10,
+      "only_if_caller_mentions": ["storm", "hail", "wind", "tree (fell|came down)", "insurance"],
+      "agent_says": ["insurance", "claim", "adjuster"]
+    },
+    {
+      "id": "offer_inspection",
+      "label": "Offers the free inspection",
+      "weight": 15,
+      "agent_says": ["free (roof )?inspection", "inspection is free", "no[- ]cost (inspection|estimate)", "free estimate"]
+    },
+    {
+      "id": "propose_time",
+      "label": "Proposes a specific time slot",
+      "weight": 15,
+      "agent_says": ["(monday|tuesday|wednesday|thursday|friday|saturday|tomorrow) (morning|afternoon|at)", "\\b\\d{1,2}(:\\d{2})? ?(am|pm)\\b", "\\b(morning|afternoon) or (the )?(morning|afternoon)\\b"]
+    },
+    {
+      "id": "confirm",
+      "label": "Repeats the booked day, time and address back",
+      "weight": 15,
+      "agent_says": ["(you're|you are|we're) (all )?(set|booked|confirmed) for", "just to confirm", "to confirm,? (we|i) have you", "see you (on )?(monday|tuesday|wednesday|thursday|friday|saturday|tomorrow)"]
+    }
+  ],
+  "objections": {
+    "price_only": ["how much", "ballpark", "just (want|need) a (price|quote|number)", "what does .* cost", "price"],
+    "shopping_around": ["other (quotes|companies|roofers)", "shopping around", "few quotes"],
+    "spouse": ["(talk|check) (to|with) my (wife|husband|spouse|partner)", "(wife|husband|spouse|partner) (decides|handles)"],
+    "not_now": ["not (right )?now", "call (me |you )?back", "think about it", "not ready"]
+  },
+  "objection_handling": {
+    "acknowledge": ["totally (fair|understand)", "makes (total |complete )?sense", "i (completely |totally )?understand", "good question", "fair question", "of course", "absolutely", "i hear you"],
+    "steer_to_appointment": ["inspection", "come (out|by|take a look)", "take a look", "(set|book|schedule) (you|a|up)", "(free|no[- ]cost) estimate", "\\b(morning|afternoon)\\b"]
+  }
+}

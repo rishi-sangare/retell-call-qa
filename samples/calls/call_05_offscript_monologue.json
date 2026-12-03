@@ -1,0 +1,804 @@
+{
+ "call_id": "call_05_offscript_monologue",
+ "agent_id": "agent_demo_ridgeline",
+ "call_status": "ended",
+ "start_timestamp": 1764950400000,
+ "end_timestamp": 1764950465850,
+ "transcript": "Agent: Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?\nUser: Do you guys also do gutters? And what kind of warranty do you give?\nAgent: Great questions. We do install seamless aluminum gutters and gutter guards, and we can usually do them on the same visit as a roof. On warranties, our shingle manufacturer covers the materials for the life of the roof, and on top of that we give our own workmanship warranty, which covers anything related to the installation itself, like flashing or nail pops, and we also register every roof with the manufacturer. Are you the homeowner?\nUser: Yeah, I own it. Sorry, what was the workmanship warranty again?\nAgent: Ten years on workmanship. Would you like a free estimate? What's your zip code?\nUser: 06511.\nAgent: Thanks. I have Wednesday afternoon at 3 pm.\nUser: Okay.\nAgent: Great, to confirm we have you Wednesday at 3 pm.",
+ "transcript_object": [
+  {
+   "role": "agent",
+   "content": "Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?",
+   "words": [
+    {
+     "word": "Thanks",
+     "start": 0.4,
+     "end": 0.83
+    },
+    {
+     "word": "for",
+     "start": 0.87,
+     "end": 1.165
+    },
+    {
+     "word": "calling",
+     "start": 1.205,
+     "end": 1.68
+    },
+    {
+     "word": "Ridgeline",
+     "start": 1.72,
+     "end": 2.285
+    },
+    {
+     "word": "Roofing,",
+     "start": 2.325,
+     "end": 2.8
+    },
+    {
+     "word": "this",
+     "start": 2.84,
+     "end": 3.18
+    },
+    {
+     "word": "is",
+     "start": 3.22,
+     "end": 3.47
+    },
+    {
+     "word": "Ava.",
+     "start": 3.51,
+     "end": 3.805
+    },
+    {
+     "word": "How",
+     "start": 3.845,
+     "end": 4.14
+    },
+    {
+     "word": "can",
+     "start": 4.18,
+     "end": 4.475
+    },
+    {
+     "word": "I",
+     "start": 4.515,
+     "end": 4.72
+    },
+    {
+     "word": "help",
+     "start": 4.76,
+     "end": 5.1
+    },
+    {
+     "word": "you",
+     "start": 5.14,
+     "end": 5.435
+    },
+    {
+     "word": "today?",
+     "start": 5.475,
+     "end": 5.86
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Do you guys also do gutters? And what kind of warranty do you give?",
+   "words": [
+    {
+     "word": "Do",
+     "start": 6.46,
+     "end": 6.71
+    },
+    {
+     "word": "you",
+     "start": 6.75,
+     "end": 7.045
+    },
+    {
+     "word": "guys",
+     "start": 7.085,
+     "end": 7.425
+    },
+    {
+     "word": "also",
+     "start": 7.465,
+     "end": 7.805
+    },
+    {
+     "word": "do",
+     "start": 7.845,
+     "end": 8.095
+    },
+    {
+     "word": "gutters?",
+     "start": 8.135,
+     "end": 8.61
+    },
+    {
+     "word": "And",
+     "start": 8.65,
+     "end": 8.945
+    },
+    {
+     "word": "what",
+     "start": 8.985,
+     "end": 9.325
+    },
+    {
+     "word": "kind",
+     "start": 9.365,
+     "end": 9.705
+    },
+    {
+     "word": "of",
+     "start": 9.745,
+     "end": 9.995
+    },
+    {
+     "word": "warranty",
+     "start": 10.035,
+     "end": 10.555
+    },
+    {
+     "word": "do",
+     "start": 10.595,
+     "end": 10.845
+    },
+    {
+     "word": "you",
+     "start": 10.885,
+     "end": 11.18
+    },
+    {
+     "word": "give?",
+     "start": 11.22,
+     "end": 11.56
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Great questions. We do install seamless aluminum gutters and gutter guards, and we can usually do them on the same visit as a roof. On warranties, our shingle manufacturer covers the materials for the life of the roof, and on top of that we give our own workmanship warranty, which covers anything related to the installation itself, like flashing or nail pops, and we also register every roof with the manufacturer. Are you the homeowner?",
+   "words": [
+    {
+     "word": "Great",
+     "start": 12.36,
+     "end": 12.745
+    },
+    {
+     "word": "questions.",
+     "start": 12.785,
+     "end": 13.35
+    },
+    {
+     "word": "We",
+     "start": 13.39,
+     "end": 13.64
+    },
+    {
+     "word": "do",
+     "start": 13.68,
+     "end": 13.93
+    },
+    {
+     "word": "install",
+     "start": 13.97,
+     "end": 14.445
+    },
+    {
+     "word": "seamless",
+     "start": 14.485,
+     "end": 15.005
+    },
+    {
+     "word": "aluminum",
+     "start": 15.045,
+     "end": 15.565
+    },
+    {
+     "word": "gutters",
+     "start": 15.605,
+     "end": 16.08
+    },
+    {
+     "word": "and",
+     "start": 16.12,
+     "end": 16.415
+    },
+    {
+     "word": "gutter",
+     "start": 16.455,
+     "end": 16.885
+    },
+    {
+     "word": "guards,",
+     "start": 16.925,
+     "end": 17.355
+    },
+    {
+     "word": "and",
+     "start": 17.395,
+     "end": 17.69
+    },
+    {
+     "word": "we",
+     "start": 17.73,
+     "end": 17.98
+    },
+    {
+     "word": "can",
+     "start": 18.02,
+     "end": 18.315
+    },
+    {
+     "word": "usually",
+     "start": 18.355,
+     "end": 18.83
+    },
+    {
+     "word": "do",
+     "start": 18.87,
+     "end": 19.12
+    },
+    {
+     "word": "them",
+     "start": 19.16,
+     "end": 19.5
+    },
+    {
+     "word": "on",
+     "start": 19.54,
+     "end": 19.79
+    },
+    {
+     "word": "the",
+     "start": 19.83,
+     "end": 20.125
+    },
+    {
+     "word": "same",
+     "start": 20.165,
+     "end": 20.505
+    },
+    {
+     "word": "visit",
+     "start": 20.545,
+     "end": 20.93
+    },
+    {
+     "word": "as",
+     "start": 20.97,
+     "end": 21.22
+    },
+    {
+     "word": "a",
+     "start": 21.26,
+     "end": 21.465
+    },
+    {
+     "word": "roof.",
+     "start": 21.505,
+     "end": 21.845
+    },
+    {
+     "word": "On",
+     "start": 21.885,
+     "end": 22.135
+    },
+    {
+     "word": "warranties,",
+     "start": 22.175,
+     "end": 22.785
+    },
+    {
+     "word": "our",
+     "start": 22.825,
+     "end": 23.12
+    },
+    {
+     "word": "shingle",
+     "start": 23.16,
+     "end": 23.635
+    },
+    {
+     "word": "manufacturer",
+     "start": 23.675,
+     "end": 24.375
+    },
+    {
+     "word": "covers",
+     "start": 24.415,
+     "end": 24.845
+    },
+    {
+     "word": "the",
+     "start": 24.885,
+     "end": 25.18
+    },
+    {
+     "word": "materials",
+     "start": 25.22,
+     "end": 25.785
+    },
+    {
+     "word": "for",
+     "start": 25.825,
+     "end": 26.12
+    },
+    {
+     "word": "the",
+     "start": 26.16,
+     "end": 26.455
+    },
+    {
+     "word": "life",
+     "start": 26.495,
+     "end": 26.835
+    },
+    {
+     "word": "of",
+     "start": 26.875,
+     "end": 27.125
+    },
+    {
+     "word": "the",
+     "start": 27.165,
+     "end": 27.46
+    },
+    {
+     "word": "roof,",
+     "start": 27.5,
+     "end": 27.84
+    },
+    {
+     "word": "and",
+     "start": 27.88,
+     "end": 28.175
+    },
+    {
+     "word": "on",
+     "start": 28.215,
+     "end": 28.465
+    },
+    {
+     "word": "top",
+     "start": 28.505,
+     "end": 28.8
+    },
+    {
+     "word": "of",
+     "start": 28.84,
+     "end": 29.09
+    },
+    {
+     "word": "that",
+     "start": 29.13,
+     "end": 29.47
+    },
+    {
+     "word": "we",
+     "start": 29.51,
+     "end": 29.76
+    },
+    {
+     "word": "give",
+     "start": 29.8,
+     "end": 30.14
+    },
+    {
+     "word": "our",
+     "start": 30.18,
+     "end": 30.475
+    },
+    {
+     "word": "own",
+     "start": 30.515,
+     "end": 30.81
+    },
+    {
+     "word": "workmanship",
+     "start": 30.85,
+     "end": 31.505
+    },
+    {
+     "word": "warranty,",
+     "start": 31.545,
+     "end": 32.065
+    },
+    {
+     "word": "which",
+     "start": 32.105,
+     "end": 32.49
+    },
+    {
+     "word": "covers",
+     "start": 32.53,
+     "end": 32.96
+    },
+    {
+     "word": "anything",
+     "start": 33.0,
+     "end": 33.52
+    },
+    {
+     "word": "related",
+     "start": 33.56,
+     "end": 34.035
+    },
+    {
+     "word": "to",
+     "start": 34.075,
+     "end": 34.325
+    },
+    {
+     "word": "the",
+     "start": 34.365,
+     "end": 34.66
+    },
+    {
+     "word": "installation",
+     "start": 34.7,
+     "end": 35.4
+    },
+    {
+     "word": "itself,",
+     "start": 35.44,
+     "end": 35.87
+    },
+    {
+     "word": "like",
+     "start": 35.91,
+     "end": 36.25
+    },
+    {
+     "word": "flashing",
+     "start": 36.29,
+     "end": 36.81
+    },
+    {
+     "word": "or",
+     "start": 36.85,
+     "end": 37.1
+    },
+    {
+     "word": "nail",
+     "start": 37.14,
+     "end": 37.48
+    },
+    {
+     "word": "pops,",
+     "start": 37.52,
+     "end": 37.86
+    },
+    {
+     "word": "and",
+     "start": 37.9,
+     "end": 38.195
+    },
+    {
+     "word": "we",
+     "start": 38.235,
+     "end": 38.485
+    },
+    {
+     "word": "also",
+     "start": 38.525,
+     "end": 38.865
+    },
+    {
+     "word": "register",
+     "start": 38.905,
+     "end": 39.425
+    },
+    {
+     "word": "every",
+     "start": 39.465,
+     "end": 39.85
+    },
+    {
+     "word": "roof",
+     "start": 39.89,
+     "end": 40.23
+    },
+    {
+     "word": "with",
+     "start": 40.27,
+     "end": 40.61
+    },
+    {
+     "word": "the",
+     "start": 40.65,
+     "end": 40.945
+    },
+    {
+     "word": "manufacturer.",
+     "start": 40.985,
+     "end": 41.685
+    },
+    {
+     "word": "Are",
+     "start": 41.725,
+     "end": 42.02
+    },
+    {
+     "word": "you",
+     "start": 42.06,
+     "end": 42.355
+    },
+    {
+     "word": "the",
+     "start": 42.395,
+     "end": 42.69
+    },
+    {
+     "word": "homeowner?",
+     "start": 42.73,
+     "end": 43.295
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Yeah, I own it. Sorry, what was the workmanship warranty again?",
+   "words": [
+    {
+     "word": "Yeah,",
+     "start": 43.995,
+     "end": 44.335
+    },
+    {
+     "word": "I",
+     "start": 44.375,
+     "end": 44.58
+    },
+    {
+     "word": "own",
+     "start": 44.62,
+     "end": 44.915
+    },
+    {
+     "word": "it.",
+     "start": 44.955,
+     "end": 45.205
+    },
+    {
+     "word": "Sorry,",
+     "start": 45.245,
+     "end": 45.63
+    },
+    {
+     "word": "what",
+     "start": 45.67,
+     "end": 46.01
+    },
+    {
+     "word": "was",
+     "start": 46.05,
+     "end": 46.345
+    },
+    {
+     "word": "the",
+     "start": 46.385,
+     "end": 46.68
+    },
+    {
+     "word": "workmanship",
+     "start": 46.72,
+     "end": 47.375
+    },
+    {
+     "word": "warranty",
+     "start": 47.415,
+     "end": 47.935
+    },
+    {
+     "word": "again?",
+     "start": 47.975,
+     "end": 48.36
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Ten years on workmanship. Would you like a free estimate? What's your zip code?",
+   "words": [
+    {
+     "word": "Ten",
+     "start": 49.26,
+     "end": 49.555
+    },
+    {
+     "word": "years",
+     "start": 49.595,
+     "end": 49.98
+    },
+    {
+     "word": "on",
+     "start": 50.02,
+     "end": 50.27
+    },
+    {
+     "word": "workmanship.",
+     "start": 50.31,
+     "end": 50.965
+    },
+    {
+     "word": "Would",
+     "start": 51.005,
+     "end": 51.39
+    },
+    {
+     "word": "you",
+     "start": 51.43,
+     "end": 51.725
+    },
+    {
+     "word": "like",
+     "start": 51.765,
+     "end": 52.105
+    },
+    {
+     "word": "a",
+     "start": 52.145,
+     "end": 52.35
+    },
+    {
+     "word": "free",
+     "start": 52.39,
+     "end": 52.73
+    },
+    {
+     "word": "estimate?",
+     "start": 52.77,
+     "end": 53.29
+    },
+    {
+     "word": "What's",
+     "start": 53.33,
+     "end": 53.715
+    },
+    {
+     "word": "your",
+     "start": 53.755,
+     "end": 54.095
+    },
+    {
+     "word": "zip",
+     "start": 54.135,
+     "end": 54.43
+    },
+    {
+     "word": "code?",
+     "start": 54.47,
+     "end": 54.81
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "06511.",
+   "words": [
+    {
+     "word": "06511.",
+     "start": 55.41,
+     "end": 55.795
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Thanks. I have Wednesday afternoon at 3 pm.",
+   "words": [
+    {
+     "word": "Thanks.",
+     "start": 56.795,
+     "end": 57.225
+    },
+    {
+     "word": "I",
+     "start": 57.265,
+     "end": 57.47
+    },
+    {
+     "word": "have",
+     "start": 57.51,
+     "end": 57.85
+    },
+    {
+     "word": "Wednesday",
+     "start": 57.89,
+     "end": 58.455
+    },
+    {
+     "word": "afternoon",
+     "start": 58.495,
+     "end": 59.06
+    },
+    {
+     "word": "at",
+     "start": 59.1,
+     "end": 59.35
+    },
+    {
+     "word": "3",
+     "start": 59.39,
+     "end": 59.595
+    },
+    {
+     "word": "pm.",
+     "start": 59.635,
+     "end": 59.885
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Okay.",
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 60.485,
+     "end": 60.825
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Great, to confirm we have you Wednesday at 3 pm.",
+   "words": [
+    {
+     "word": "Great,",
+     "start": 61.425,
+     "end": 61.81
+    },
+    {
+     "word": "to",
+     "start": 61.85,
+     "end": 62.1
+    },
+    {
+     "word": "confirm",
+     "start": 62.14,
+     "end": 62.615
+    },
+    {
+     "word": "we",
+     "start": 62.655,
+     "end": 62.905
+    },
+    {
+     "word": "have",
+     "start": 62.945,
+     "end": 63.285
+    },
+    {
+     "word": "you",
+     "start": 63.325,
+     "end": 63.62
+    },
+    {
+     "word": "Wednesday",
+     "start": 63.66,
+     "end": 64.225
+    },
+    {
+     "word": "at",
+     "start": 64.265,
+     "end": 64.515
+    },
+    {
+     "word": "3",
+     "start": 64.555,
+     "end": 64.76
+    },
+    {
+     "word": "pm.",
+     "start": 64.8,
+     "end": 65.05
+    }
+   ]
+  }
+ ]
+}

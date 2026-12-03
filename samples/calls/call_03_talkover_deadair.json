@@ -1,0 +1,693 @@
+{
+ "call_id": "call_03_talkover_deadair",
+ "agent_id": "agent_demo_ridgeline",
+ "call_status": "ended",
+ "start_timestamp": 1764950400000,
+ "end_timestamp": 1764950456635,
+ "transcript": "Agent: Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?\nUser: Hi, my neighbor just had their roof done and I was wondering if you could -\nAgent: Absolutely! Are you calling about a repair or a replacement?\nUser: Well, there's a water stain on the ceiling in the upstairs bedroom and it got bigger after the rain last night.\nAgent: Is it leaking right now?\nUser: I don't think it's dripping, it's just a stain.\nAgent: Okay. Do you own the home?\nUser: Yes.\nAgent: We can send someone out for a free inspection. What's the address?\nUser: 18 Ridge Road, zip code 06514.\nAgent: I have tomorrow morning at 9 am.\nUser: That works.\nAgent: You're all set for tomorrow at 9 am at 18 Ridge Road.",
+ "transcript_object": [
+  {
+   "role": "agent",
+   "content": "Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?",
+   "words": [
+    {
+     "word": "Thanks",
+     "start": 0.4,
+     "end": 0.83
+    },
+    {
+     "word": "for",
+     "start": 0.87,
+     "end": 1.165
+    },
+    {
+     "word": "calling",
+     "start": 1.205,
+     "end": 1.68
+    },
+    {
+     "word": "Ridgeline",
+     "start": 1.72,
+     "end": 2.285
+    },
+    {
+     "word": "Roofing,",
+     "start": 2.325,
+     "end": 2.8
+    },
+    {
+     "word": "this",
+     "start": 2.84,
+     "end": 3.18
+    },
+    {
+     "word": "is",
+     "start": 3.22,
+     "end": 3.47
+    },
+    {
+     "word": "Ava.",
+     "start": 3.51,
+     "end": 3.805
+    },
+    {
+     "word": "How",
+     "start": 3.845,
+     "end": 4.14
+    },
+    {
+     "word": "can",
+     "start": 4.18,
+     "end": 4.475
+    },
+    {
+     "word": "I",
+     "start": 4.515,
+     "end": 4.72
+    },
+    {
+     "word": "help",
+     "start": 4.76,
+     "end": 5.1
+    },
+    {
+     "word": "you",
+     "start": 5.14,
+     "end": 5.435
+    },
+    {
+     "word": "today?",
+     "start": 5.475,
+     "end": 5.86
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Hi, my neighbor just had their roof done and I was wondering if you could -",
+   "words": [
+    {
+     "word": "Hi,",
+     "start": 6.46,
+     "end": 6.71
+    },
+    {
+     "word": "my",
+     "start": 6.75,
+     "end": 7.0
+    },
+    {
+     "word": "neighbor",
+     "start": 7.04,
+     "end": 7.56
+    },
+    {
+     "word": "just",
+     "start": 7.6,
+     "end": 7.94
+    },
+    {
+     "word": "had",
+     "start": 7.98,
+     "end": 8.275
+    },
+    {
+     "word": "their",
+     "start": 8.315,
+     "end": 8.7
+    },
+    {
+     "word": "roof",
+     "start": 8.74,
+     "end": 9.08
+    },
+    {
+     "word": "done",
+     "start": 9.12,
+     "end": 9.46
+    },
+    {
+     "word": "and",
+     "start": 9.5,
+     "end": 9.795
+    },
+    {
+     "word": "I",
+     "start": 9.835,
+     "end": 10.04
+    },
+    {
+     "word": "was",
+     "start": 10.08,
+     "end": 10.375
+    },
+    {
+     "word": "wondering",
+     "start": 10.415,
+     "end": 10.98
+    },
+    {
+     "word": "if",
+     "start": 11.02,
+     "end": 11.27
+    },
+    {
+     "word": "you",
+     "start": 11.31,
+     "end": 11.605
+    },
+    {
+     "word": "could",
+     "start": 11.645,
+     "end": 12.03
+    },
+    {
+     "word": "-",
+     "start": 12.07,
+     "end": 12.23
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Absolutely! Are you calling about a repair or a replacement?",
+   "words": [
+    {
+     "word": "Absolutely!",
+     "start": 12.33,
+     "end": 12.94
+    },
+    {
+     "word": "Are",
+     "start": 12.98,
+     "end": 13.275
+    },
+    {
+     "word": "you",
+     "start": 13.315,
+     "end": 13.61
+    },
+    {
+     "word": "calling",
+     "start": 13.65,
+     "end": 14.125
+    },
+    {
+     "word": "about",
+     "start": 14.165,
+     "end": 14.55
+    },
+    {
+     "word": "a",
+     "start": 14.59,
+     "end": 14.795
+    },
+    {
+     "word": "repair",
+     "start": 14.835,
+     "end": 15.265
+    },
+    {
+     "word": "or",
+     "start": 15.305,
+     "end": 15.555
+    },
+    {
+     "word": "a",
+     "start": 15.595,
+     "end": 15.8
+    },
+    {
+     "word": "replacement?",
+     "start": 15.84,
+     "end": 16.495
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Well, there's a water stain on the ceiling in the upstairs bedroom and it got bigger after the rain last night.",
+   "words": [
+    {
+     "word": "Well,",
+     "start": 17.095,
+     "end": 17.435
+    },
+    {
+     "word": "there's",
+     "start": 17.475,
+     "end": 17.905
+    },
+    {
+     "word": "a",
+     "start": 17.945,
+     "end": 18.15
+    },
+    {
+     "word": "water",
+     "start": 18.19,
+     "end": 18.575
+    },
+    {
+     "word": "stain",
+     "start": 18.615,
+     "end": 19.0
+    },
+    {
+     "word": "on",
+     "start": 19.04,
+     "end": 19.29
+    },
+    {
+     "word": "the",
+     "start": 19.33,
+     "end": 19.625
+    },
+    {
+     "word": "ceiling",
+     "start": 19.665,
+     "end": 20.14
+    },
+    {
+     "word": "in",
+     "start": 20.18,
+     "end": 20.43
+    },
+    {
+     "word": "the",
+     "start": 20.47,
+     "end": 20.765
+    },
+    {
+     "word": "upstairs",
+     "start": 20.805,
+     "end": 21.325
+    },
+    {
+     "word": "bedroom",
+     "start": 21.365,
+     "end": 21.84
+    },
+    {
+     "word": "and",
+     "start": 21.88,
+     "end": 22.175
+    },
+    {
+     "word": "it",
+     "start": 22.215,
+     "end": 22.465
+    },
+    {
+     "word": "got",
+     "start": 22.505,
+     "end": 22.8
+    },
+    {
+     "word": "bigger",
+     "start": 22.84,
+     "end": 23.27
+    },
+    {
+     "word": "after",
+     "start": 23.31,
+     "end": 23.695
+    },
+    {
+     "word": "the",
+     "start": 23.735,
+     "end": 24.03
+    },
+    {
+     "word": "rain",
+     "start": 24.07,
+     "end": 24.41
+    },
+    {
+     "word": "last",
+     "start": 24.45,
+     "end": 24.79
+    },
+    {
+     "word": "night.",
+     "start": 24.83,
+     "end": 25.215
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Is it leaking right now?",
+   "words": [
+    {
+     "word": "Is",
+     "start": 24.615,
+     "end": 24.865
+    },
+    {
+     "word": "it",
+     "start": 24.905,
+     "end": 25.155
+    },
+    {
+     "word": "leaking",
+     "start": 25.195,
+     "end": 25.67
+    },
+    {
+     "word": "right",
+     "start": 25.71,
+     "end": 26.095
+    },
+    {
+     "word": "now?",
+     "start": 26.135,
+     "end": 26.43
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "I don't think it's dripping, it's just a stain.",
+   "words": [
+    {
+     "word": "I",
+     "start": 26.83,
+     "end": 27.035
+    },
+    {
+     "word": "don't",
+     "start": 27.075,
+     "end": 27.415
+    },
+    {
+     "word": "think",
+     "start": 27.455,
+     "end": 27.84
+    },
+    {
+     "word": "it's",
+     "start": 27.88,
+     "end": 28.175
+    },
+    {
+     "word": "dripping,",
+     "start": 28.215,
+     "end": 28.735
+    },
+    {
+     "word": "it's",
+     "start": 28.775,
+     "end": 29.07
+    },
+    {
+     "word": "just",
+     "start": 29.11,
+     "end": 29.45
+    },
+    {
+     "word": "a",
+     "start": 29.49,
+     "end": 29.695
+    },
+    {
+     "word": "stain.",
+     "start": 29.735,
+     "end": 30.12
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Okay. Do you own the home?",
+   "words": [
+    {
+     "word": "Okay.",
+     "start": 33.92,
+     "end": 34.26
+    },
+    {
+     "word": "Do",
+     "start": 34.3,
+     "end": 34.55
+    },
+    {
+     "word": "you",
+     "start": 34.59,
+     "end": 34.885
+    },
+    {
+     "word": "own",
+     "start": 34.925,
+     "end": 35.22
+    },
+    {
+     "word": "the",
+     "start": 35.26,
+     "end": 35.555
+    },
+    {
+     "word": "home?",
+     "start": 35.595,
+     "end": 35.935
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Yes.",
+   "words": [
+    {
+     "word": "Yes.",
+     "start": 36.435,
+     "end": 36.73
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "We can send someone out for a free inspection. What's the address?",
+   "words": [
+    {
+     "word": "We",
+     "start": 37.43,
+     "end": 37.68
+    },
+    {
+     "word": "can",
+     "start": 37.72,
+     "end": 38.015
+    },
+    {
+     "word": "send",
+     "start": 38.055,
+     "end": 38.395
+    },
+    {
+     "word": "someone",
+     "start": 38.435,
+     "end": 38.91
+    },
+    {
+     "word": "out",
+     "start": 38.95,
+     "end": 39.245
+    },
+    {
+     "word": "for",
+     "start": 39.285,
+     "end": 39.58
+    },
+    {
+     "word": "a",
+     "start": 39.62,
+     "end": 39.825
+    },
+    {
+     "word": "free",
+     "start": 39.865,
+     "end": 40.205
+    },
+    {
+     "word": "inspection.",
+     "start": 40.245,
+     "end": 40.855
+    },
+    {
+     "word": "What's",
+     "start": 40.895,
+     "end": 41.28
+    },
+    {
+     "word": "the",
+     "start": 41.32,
+     "end": 41.615
+    },
+    {
+     "word": "address?",
+     "start": 41.655,
+     "end": 42.13
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "18 Ridge Road, zip code 06514.",
+   "words": [
+    {
+     "word": "18",
+     "start": 42.73,
+     "end": 42.98
+    },
+    {
+     "word": "Ridge",
+     "start": 43.02,
+     "end": 43.405
+    },
+    {
+     "word": "Road,",
+     "start": 43.445,
+     "end": 43.785
+    },
+    {
+     "word": "zip",
+     "start": 43.825,
+     "end": 44.12
+    },
+    {
+     "word": "code",
+     "start": 44.16,
+     "end": 44.5
+    },
+    {
+     "word": "06514.",
+     "start": 44.54,
+     "end": 44.925
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "I have tomorrow morning at 9 am.",
+   "words": [
+    {
+     "word": "I",
+     "start": 47.325,
+     "end": 47.53
+    },
+    {
+     "word": "have",
+     "start": 47.57,
+     "end": 47.91
+    },
+    {
+     "word": "tomorrow",
+     "start": 47.95,
+     "end": 48.47
+    },
+    {
+     "word": "morning",
+     "start": 48.51,
+     "end": 48.985
+    },
+    {
+     "word": "at",
+     "start": 49.025,
+     "end": 49.275
+    },
+    {
+     "word": "9",
+     "start": 49.315,
+     "end": 49.52
+    },
+    {
+     "word": "am.",
+     "start": 49.56,
+     "end": 49.81
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "That works.",
+   "words": [
+    {
+     "word": "That",
+     "start": 50.41,
+     "end": 50.75
+    },
+    {
+     "word": "works.",
+     "start": 50.79,
+     "end": 51.175
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "You're all set for tomorrow at 9 am at 18 Ridge Road.",
+   "words": [
+    {
+     "word": "You're",
+     "start": 51.675,
+     "end": 52.06
+    },
+    {
+     "word": "all",
+     "start": 52.1,
+     "end": 52.395
+    },
+    {
+     "word": "set",
+     "start": 52.435,
+     "end": 52.73
+    },
+    {
+     "word": "for",
+     "start": 52.77,
+     "end": 53.065
+    },
+    {
+     "word": "tomorrow",
+     "start": 53.105,
+     "end": 53.625
+    },
+    {
+     "word": "at",
+     "start": 53.665,
+     "end": 53.915
+    },
+    {
+     "word": "9",
+     "start": 53.955,
+     "end": 54.16
+    },
+    {
+     "word": "am",
+     "start": 54.2,
+     "end": 54.45
+    },
+    {
+     "word": "at",
+     "start": 54.49,
+     "end": 54.74
+    },
+    {
+     "word": "18",
+     "start": 54.78,
+     "end": 55.03
+    },
+    {
+     "word": "Ridge",
+     "start": 55.07,
+     "end": 55.455
+    },
+    {
+     "word": "Road.",
+     "start": 55.495,
+     "end": 55.835
+    }
+   ]
+  }
+ ]
+}
