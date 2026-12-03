@@ -1,0 +1,558 @@
+{
+ "call_id": "call_02_price_ignored",
+ "agent_id": "agent_demo_ridgeline",
+ "call_status": "ended",
+ "start_timestamp": 1764950400000,
+ "end_timestamp": 1764950447269,
+ "transcript": "Agent: Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?\nUser: I just want a price. How much for a new roof on a ranch house?\nAgent: I can help with that. Are you the homeowner?\nUser: Yes. But I really just need a ballpark number.\nAgent: Sure. Is there any active leak right now?\nUser: No. Look, if you can't give me a number I'll just call someone else.\nAgent: Every roof is different, so pricing depends on the size, the pitch and the materials. Our team would need to see it. Can I get your zip code?\nUser: Never mind, thanks.",
+ "transcript_object": [
+  {
+   "role": "agent",
+   "content": "Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?",
+   "words": [
+    {
+     "word": "Thanks",
+     "start": 0.4,
+     "end": 0.83
+    },
+    {
+     "word": "for",
+     "start": 0.87,
+     "end": 1.165
+    },
+    {
+     "word": "calling",
+     "start": 1.205,
+     "end": 1.68
+    },
+    {
+     "word": "Ridgeline",
+     "start": 1.72,
+     "end": 2.285
+    },
+    {
+     "word": "Roofing,",
+     "start": 2.325,
+     "end": 2.8
+    },
+    {
+     "word": "this",
+     "start": 2.84,
+     "end": 3.18
+    },
+    {
+     "word": "is",
+     "start": 3.22,
+     "end": 3.47
+    },
+    {
+     "word": "Ava.",
+     "start": 3.51,
+     "end": 3.805
+    },
+    {
+     "word": "How",
+     "start": 3.845,
+     "end": 4.14
+    },
+    {
+     "word": "can",
+     "start": 4.18,
+     "end": 4.475
+    },
+    {
+     "word": "I",
+     "start": 4.515,
+     "end": 4.72
+    },
+    {
+     "word": "help",
+     "start": 4.76,
+     "end": 5.1
+    },
+    {
+     "word": "you",
+     "start": 5.14,
+     "end": 5.435
+    },
+    {
+     "word": "today?",
+     "start": 5.475,
+     "end": 5.86
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "I just want a price. How much for a new roof on a ranch house?",
+   "words": [
+    {
+     "word": "I",
+     "start": 6.46,
+     "end": 6.665
+    },
+    {
+     "word": "just",
+     "start": 6.705,
+     "end": 7.045
+    },
+    {
+     "word": "want",
+     "start": 7.085,
+     "end": 7.425
+    },
+    {
+     "word": "a",
+     "start": 7.465,
+     "end": 7.67
+    },
+    {
+     "word": "price.",
+     "start": 7.71,
+     "end": 8.095
+    },
+    {
+     "word": "How",
+     "start": 8.135,
+     "end": 8.43
+    },
+    {
+     "word": "much",
+     "start": 8.47,
+     "end": 8.81
+    },
+    {
+     "word": "for",
+     "start": 8.85,
+     "end": 9.145
+    },
+    {
+     "word": "a",
+     "start": 9.185,
+     "end": 9.39
+    },
+    {
+     "word": "new",
+     "start": 9.43,
+     "end": 9.725
+    },
+    {
+     "word": "roof",
+     "start": 9.765,
+     "end": 10.105
+    },
+    {
+     "word": "on",
+     "start": 10.145,
+     "end": 10.395
+    },
+    {
+     "word": "a",
+     "start": 10.435,
+     "end": 10.64
+    },
+    {
+     "word": "ranch",
+     "start": 10.68,
+     "end": 11.065
+    },
+    {
+     "word": "house?",
+     "start": 11.105,
+     "end": 11.49
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "I can help with that. Are you the homeowner?",
+   "words": [
+    {
+     "word": "I",
+     "start": 12.59,
+     "end": 12.795
+    },
+    {
+     "word": "can",
+     "start": 12.835,
+     "end": 13.13
+    },
+    {
+     "word": "help",
+     "start": 13.17,
+     "end": 13.51
+    },
+    {
+     "word": "with",
+     "start": 13.55,
+     "end": 13.89
+    },
+    {
+     "word": "that.",
+     "start": 13.93,
+     "end": 14.27
+    },
+    {
+     "word": "Are",
+     "start": 14.31,
+     "end": 14.605
+    },
+    {
+     "word": "you",
+     "start": 14.645,
+     "end": 14.94
+    },
+    {
+     "word": "the",
+     "start": 14.98,
+     "end": 15.275
+    },
+    {
+     "word": "homeowner?",
+     "start": 15.315,
+     "end": 15.88
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Yes. But I really just need a ballpark number.",
+   "words": [
+    {
+     "word": "Yes.",
+     "start": 16.38,
+     "end": 16.675
+    },
+    {
+     "word": "But",
+     "start": 16.715,
+     "end": 17.01
+    },
+    {
+     "word": "I",
+     "start": 17.05,
+     "end": 17.255
+    },
+    {
+     "word": "really",
+     "start": 17.295,
+     "end": 17.725
+    },
+    {
+     "word": "just",
+     "start": 17.765,
+     "end": 18.105
+    },
+    {
+     "word": "need",
+     "start": 18.145,
+     "end": 18.485
+    },
+    {
+     "word": "a",
+     "start": 18.525,
+     "end": 18.73
+    },
+    {
+     "word": "ballpark",
+     "start": 18.77,
+     "end": 19.29
+    },
+    {
+     "word": "number.",
+     "start": 19.33,
+     "end": 19.76
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Sure. Is there any active leak right now?",
+   "words": [
+    {
+     "word": "Sure.",
+     "start": 21.86,
+     "end": 22.2
+    },
+    {
+     "word": "Is",
+     "start": 22.24,
+     "end": 22.49
+    },
+    {
+     "word": "there",
+     "start": 22.53,
+     "end": 22.915
+    },
+    {
+     "word": "any",
+     "start": 22.955,
+     "end": 23.25
+    },
+    {
+     "word": "active",
+     "start": 23.29,
+     "end": 23.72
+    },
+    {
+     "word": "leak",
+     "start": 23.76,
+     "end": 24.1
+    },
+    {
+     "word": "right",
+     "start": 24.14,
+     "end": 24.525
+    },
+    {
+     "word": "now?",
+     "start": 24.565,
+     "end": 24.86
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "No. Look, if you can't give me a number I'll just call someone else.",
+   "words": [
+    {
+     "word": "No.",
+     "start": 25.56,
+     "end": 25.81
+    },
+    {
+     "word": "Look,",
+     "start": 25.85,
+     "end": 26.19
+    },
+    {
+     "word": "if",
+     "start": 26.23,
+     "end": 26.48
+    },
+    {
+     "word": "you",
+     "start": 26.52,
+     "end": 26.815
+    },
+    {
+     "word": "can't",
+     "start": 26.855,
+     "end": 27.195
+    },
+    {
+     "word": "give",
+     "start": 27.235,
+     "end": 27.575
+    },
+    {
+     "word": "me",
+     "start": 27.615,
+     "end": 27.865
+    },
+    {
+     "word": "a",
+     "start": 27.905,
+     "end": 28.11
+    },
+    {
+     "word": "number",
+     "start": 28.15,
+     "end": 28.58
+    },
+    {
+     "word": "I'll",
+     "start": 28.62,
+     "end": 28.915
+    },
+    {
+     "word": "just",
+     "start": 28.955,
+     "end": 29.295
+    },
+    {
+     "word": "call",
+     "start": 29.335,
+     "end": 29.675
+    },
+    {
+     "word": "someone",
+     "start": 29.715,
+     "end": 30.19
+    },
+    {
+     "word": "else.",
+     "start": 30.23,
+     "end": 30.57
+    }
+   ]
+  },
+  {
+   "role": "agent",
+   "content": "Every roof is different, so pricing depends on the size, the pitch and the materials. Our team would need to see it. Can I get your zip code?",
+   "words": [
+    {
+     "word": "Every",
+     "start": 34.17,
+     "end": 34.555
+    },
+    {
+     "word": "roof",
+     "start": 34.595,
+     "end": 34.935
+    },
+    {
+     "word": "is",
+     "start": 34.975,
+     "end": 35.225
+    },
+    {
+     "word": "different,",
+     "start": 35.265,
+     "end": 35.83
+    },
+    {
+     "word": "so",
+     "start": 35.87,
+     "end": 36.12
+    },
+    {
+     "word": "pricing",
+     "start": 36.16,
+     "end": 36.635
+    },
+    {
+     "word": "depends",
+     "start": 36.675,
+     "end": 37.15
+    },
+    {
+     "word": "on",
+     "start": 37.19,
+     "end": 37.44
+    },
+    {
+     "word": "the",
+     "start": 37.48,
+     "end": 37.775
+    },
+    {
+     "word": "size,",
+     "start": 37.815,
+     "end": 38.155
+    },
+    {
+     "word": "the",
+     "start": 38.195,
+     "end": 38.49
+    },
+    {
+     "word": "pitch",
+     "start": 38.53,
+     "end": 38.915
+    },
+    {
+     "word": "and",
+     "start": 38.955,
+     "end": 39.25
+    },
+    {
+     "word": "the",
+     "start": 39.29,
+     "end": 39.585
+    },
+    {
+     "word": "materials.",
+     "start": 39.625,
+     "end": 40.19
+    },
+    {
+     "word": "Our",
+     "start": 40.23,
+     "end": 40.525
+    },
+    {
+     "word": "team",
+     "start": 40.565,
+     "end": 40.905
+    },
+    {
+     "word": "would",
+     "start": 40.945,
+     "end": 41.33
+    },
+    {
+     "word": "need",
+     "start": 41.37,
+     "end": 41.71
+    },
+    {
+     "word": "to",
+     "start": 41.75,
+     "end": 42.0
+    },
+    {
+     "word": "see",
+     "start": 42.04,
+     "end": 42.335
+    },
+    {
+     "word": "it.",
+     "start": 42.375,
+     "end": 42.625
+    },
+    {
+     "word": "Can",
+     "start": 42.665,
+     "end": 42.96
+    },
+    {
+     "word": "I",
+     "start": 43.0,
+     "end": 43.205
+    },
+    {
+     "word": "get",
+     "start": 43.245,
+     "end": 43.54
+    },
+    {
+     "word": "your",
+     "start": 43.58,
+     "end": 43.92
+    },
+    {
+     "word": "zip",
+     "start": 43.96,
+     "end": 44.255
+    },
+    {
+     "word": "code?",
+     "start": 44.295,
+     "end": 44.635
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": "Never mind, thanks.",
+   "words": [
+    {
+     "word": "Never",
+     "start": 45.235,
+     "end": 45.62
+    },
+    {
+     "word": "mind,",
+     "start": 45.66,
+     "end": 46.0
+    },
+    {
+     "word": "thanks.",
+     "start": 46.04,
+     "end": 46.47
+    }
+   ]
+  }
+ ]
+}
