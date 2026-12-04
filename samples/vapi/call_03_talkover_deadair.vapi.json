@@ -1,0 +1,122 @@
+{
+ "id": "vapi_call_03_talkover_deadair",
+ "type": "inboundPhoneCall",
+ "status": "ended",
+ "endedReason": "customer-ended-call",
+ "startedAt": "2026-12-04T09:20:00.000Z",
+ "endedAt": "2026-12-04T09:20:55.835Z",
+ "artifact": {
+  "messages": [
+   {
+    "role": "system",
+    "message": "You are Ava, the receptionist for Ridgeline Roofing.",
+    "time": 1796400000000,
+    "secondsFromStart": 0
+   },
+   {
+    "role": "bot",
+    "message": "Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?",
+    "time": 1796400000400,
+    "endTime": 1796400005860,
+    "secondsFromStart": 0.4
+   },
+   {
+    "role": "user",
+    "message": "Hi, my neighbor just had their roof done and I was wondering if you could -",
+    "time": 1796400006460,
+    "endTime": 1796400012230,
+    "secondsFromStart": 6.46
+   },
+   {
+    "role": "bot",
+    "message": "Absolutely! Are you calling about a repair or a replacement?",
+    "time": 1796400012330,
+    "endTime": 1796400016495,
+    "secondsFromStart": 12.33
+   },
+   {
+    "role": "user",
+    "message": "Well, there's a water stain on the ceiling in the upstairs bedroom and it got bigger after the rain last night.",
+    "time": 1796400017095,
+    "endTime": 1796400025215,
+    "secondsFromStart": 17.095
+   },
+   {
+    "role": "bot",
+    "message": "Is it leaking right now?",
+    "time": 1796400024615,
+    "endTime": 1796400026430,
+    "secondsFromStart": 24.615
+   },
+   {
+    "role": "user",
+    "message": "I don't think it's dripping, it's just a stain.",
+    "time": 1796400026830,
+    "endTime": 1796400030120,
+    "secondsFromStart": 26.83
+   },
+   {
+    "role": "bot",
+    "message": "Okay. Do you own the home?",
+    "time": 1796400033920,
+    "endTime": 1796400035935,
+    "secondsFromStart": 33.92
+   },
+   {
+    "role": "user",
+    "message": "Yes.",
+    "time": 1796400036435,
+    "endTime": 1796400036730,
+    "secondsFromStart": 36.435
+   },
+   {
+    "role": "bot",
+    "message": "We can send someone out for a free inspection. What's the address?",
+    "time": 1796400037430,
+    "endTime": 1796400042130,
+    "secondsFromStart": 37.43
+   },
+   {
+    "role": "tool_calls",
+    "time": 1796400042135,
+    "secondsFromStart": 42.13,
+    "toolCalls": [
+     {
+      "function": {
+       "name": "check_calendar"
+      }
+     }
+    ]
+   },
+   {
+    "role": "user",
+    "message": "18 Ridge Road, zip code 06514.",
+    "time": 1796400042730,
+    "endTime": 1796400044925,
+    "secondsFromStart": 42.73
+   },
+   {
+    "role": "bot",
+    "message": "I have tomorrow morning at 9 am.",
+    "time": 1796400047325,
+    "endTime": 1796400049810,
+    "secondsFromStart": 47.325
+   },
+   {
+    "role": "user",
+    "message": "That works.",
+    "time": 1796400050410,
+    "endTime": 1796400051175,
+    "secondsFromStart": 50.41
+   },
+   {
+    "role": "bot",
+    "message": "You're all set for tomorrow at 9 am at 18 Ridge Road.",
+    "time": 1796400051675,
+    "endTime": 1796400055835,
+    "secondsFromStart": 51.675
+   }
+  ],
+  "transcript": "AI: Thanks for calling Ridgeline Roofing, this is Ava. How can I help you today?\nUser: Hi, my neighbor just had their roof done and I was wondering if you could -\nAI: Absolutely! Are you calling about a repair or a replacement?\nUser: Well, there's a water stain on the ceiling in the upstairs bedroom and it got bigger after the rain last night.\nAI: Is it leaking right now?\nUser: I don't think it's dripping, it's just a stain.\nAI: Okay. Do you own the home?\nUser: Yes.\nAI: We can send someone out for a free inspection. What's the address?\nUser: 18 Ridge Road, zip code 06514.\nAI: I have tomorrow morning at 9 am.\nUser: That works.\nAI: You're all set for tomorrow at 9 am at 18 Ridge Road."
+ }
+}

@@ -1,4 +1,4 @@
-"""Load calls in Retell's format.
+"""Load calls from Retell, Vapi, or plain text transcripts.
 
 Retell's "get call" API (and its call_analyzed webhook) returns a call object whose
 `transcript_object` is a list of utterances:
@@ -22,6 +22,11 @@ class Turn:
     start: float         # first word start, seconds
     end: float           # last word end, seconds
     words: list = field(default_factory=list)
+    timed: bool = False  # turn-level start/end known even without word timings (Vapi)
+
+    @property
+    def has_timing(self) -> bool:
+        return bool(self.words) or self.timed
 
     @property
     def word_count(self) -> int:
@@ -89,8 +94,81 @@ def call_from_retell(obj: dict) -> Call:
     return Call(obj.get("call_id") or "unknown", turns, duration, meta)
 
 
+VAPI_AGENT_ROLES = {"bot", "assistant"}
+VAPI_USER_ROLES = {"user"}
+
+
+def _iso_seconds(v):
+    from datetime import datetime
+    try:
+        return datetime.fromisoformat(str(v).replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return None
+
+
+def is_vapi(obj: dict) -> bool:
+    if isinstance(obj.get("artifact"), dict):
+        return True
+    msgs = obj.get("messages") or []
+    return any(isinstance(m, dict) and "secondsFromStart" in m for m in msgs)
+
+
+def call_from_vapi(obj: dict) -> Call:
+    """A Vapi call object (GET /call/{id}, or the call inside an end-of-call-report).
+
+    Uses artifact.messages (falls back to top-level messages): role "bot"/"user",
+    `message`, `secondsFromStart`, and `time`/`endTime` in epoch ms. Vapi has no
+    word timings, so each turn gets the start/end of its message. Consecutive
+    messages from the same speaker are merged into one turn. System and tool
+    messages are skipped.
+    """
+    art = obj.get("artifact") if isinstance(obj.get("artifact"), dict) else {}
+    msgs = art.get("messages") or obj.get("messages") or []
+    turns = []
+    for m in msgs:
+        role = (m.get("role") or "").lower()
+        if role in VAPI_AGENT_ROLES:
+            role = "agent"
+        elif role in VAPI_USER_ROLES:
+            role = "user"
+        else:
+            continue
+        text = (m.get("message") or m.get("content") or "").strip()
+        if not text:
+            continue
+        start = m.get("secondsFromStart")
+        timed = start is not None
+        start = float(start or 0.0)
+        if m.get("time") is not None and m.get("endTime") is not None:
+            end = start + max(0.0, (float(m["endTime"]) - float(m["time"])) / 1000)
+        elif m.get("duration") is not None:
+            d = float(m["duration"])
+            end = start + (d / 1000 if d > 100 else d)
+        else:
+            end = start
+        if turns and turns[-1].role == role:
+            prev = turns[-1]
+            prev.text += " " + text
+            prev.end = max(prev.end, end)
+            continue
+        turns.append(Turn(len(turns), role, text, start, end, [], timed=timed))
+    if not turns:
+        transcript = art.get("transcript") or obj.get("transcript")
+        if isinstance(transcript, str):
+            return call_from_text(transcript, obj.get("id") or "unknown")
+    a, b = _iso_seconds(obj.get("startedAt")), _iso_seconds(obj.get("endedAt"))
+    duration = (b - a) if a is not None and b is not None else max((t.end for t in turns), default=0.0)
+    meta = {k: obj.get(k) for k in ("assistantId", "endedReason", "type", "status") if obj.get(k)}
+    meta["platform"] = "vapi"
+    return Call(obj.get("id") or "unknown", turns, duration, meta)
+
+
+def call_from_any(obj: dict) -> Call:
+    return call_from_vapi(obj) if is_vapi(obj) else call_from_retell(obj)
+
+
 def load_calls(path: str | Path) -> list:
-    """A Retell call JSON file, a JSON list of calls, a .txt transcript, or a folder of them."""
+    """A Retell or Vapi call JSON file, a JSON list of calls, a .txt transcript, or a folder of them."""
     p = Path(path)
     files = sorted([*p.glob("*.json"), *p.glob("*.txt")]) if p.is_dir() else [p]
     calls = []
@@ -100,5 +178,5 @@ def load_calls(path: str | Path) -> list:
             continue
         data = json.loads(f.read_text())
         for obj in data if isinstance(data, list) else [data]:
-            calls.append(call_from_retell(obj))
+            calls.append(call_from_any(obj))
     return calls

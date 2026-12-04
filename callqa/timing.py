@@ -34,7 +34,7 @@ def timing_findings(call) -> list:
     out = []
     turns = call.turns
     for prev, cur in zip(turns, turns[1:]):
-        if not (prev.words and cur.words):
+        if not (prev.has_timing and cur.has_timing):
             continue
         if prev.role == "user" and cur.role == "agent":
             gap = cur.start - prev.end
@@ -59,7 +59,7 @@ def timing_findings(call) -> list:
     for t in call.agent_turns():
         if t.word_count > MONOLOGUE_WORDS:
             out.append(Finding("monologue", "warn", t.start, t.index,
-                               f"agent spoke {t.word_count} words in one go ({t.end - t.start:.0f}s)",
+                               f"agent spoke {t.word_count} words in one go" + (f" ({t.end - t.start:.0f}s)" if t.has_timing else ""),
                                f'agent: "{t.text[:90]}..."'))
     return out
 
@@ -68,6 +68,6 @@ def reply_gaps(call) -> list:
     """Seconds between each caller turn ending and the agent's next turn starting."""
     gaps = []
     for prev, cur in zip(call.turns, call.turns[1:]):
-        if prev.role == "user" and cur.role == "agent" and prev.words and cur.words:
+        if prev.role == "user" and cur.role == "agent" and prev.has_timing and cur.has_timing:
             gaps.append(round(cur.start - prev.end, 2))
     return gaps

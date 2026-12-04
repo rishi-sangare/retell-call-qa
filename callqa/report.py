@@ -21,7 +21,7 @@ def _timeline(cs) -> str:
     x = lambda s: 8 + (W - 16) * s / dur
     parts = []
     for t in call.turns:
-        if not t.words:
+        if not t.has_timing:
             continue
         y, cls = (6, "ag") if t.role == "agent" else (24, "us")
         parts.append(f'<rect class="{cls}" x="{x(t.start):.1f}" y="{y}" width="{max(2, x(t.end) - x(t.start)):.1f}" height="14" rx="3">'
