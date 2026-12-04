@@ -44,7 +44,7 @@ The sample calls are invented for a fictional company. No real customer data.
 ## Design notes
 
 - The rubric checks are deliberately rule-based so every result is explainable and repeatable. For judgement calls (tone, empathy, whether an answer was actually correct) the next step is an LLM judge per step, keeping the same report.
-- Timing checks need word timestamps. Calls without them still get the sales and objection checks.
+- Timing checks need word timestamps. Calls without them (including plain `.txt` transcripts with `Agent:` / `Customer:` lines) still get the sales and objection checks.
 - Thresholds live at the top of `callqa/timing.py` (slow reply 1.5 s, dead air 3 s, cut-off 0.25 s, monologue 45 words).
 
 ## Tests

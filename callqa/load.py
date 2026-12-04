@@ -42,7 +42,36 @@ class Call:
         return [t for t in self.turns if t.role == "user"]
 
 
+AGENT_LABELS = {"agent", "ai", "assistant", "bot"}
+USER_LABELS = {"user", "customer", "caller", "human", "client"}
+
+
+def call_from_text(text: str, call_id: str = "transcript") -> Call:
+    """A plain transcript, one speaker per line: "Agent: ..." / "User: ...".
+
+    Also accepts AI/Assistant/Bot and Customer/Caller/Human/Client. Lines without a
+    label are added to the previous turn. No timings, so only the script and
+    objection checks run.
+    """
+    turns = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        label, sep, rest = line.partition(":")
+        who = label.strip().lower()
+        if sep and who in AGENT_LABELS | USER_LABELS:
+            role = "agent" if who in AGENT_LABELS else "user"
+            turns.append(Turn(len(turns), role, rest.strip(), 0.0, 0.0, []))
+        elif turns:
+            turns[-1].text += " " + line
+    return Call(call_id, turns, 0.0, {"source": "plain transcript"})
+
+
 def call_from_retell(obj: dict) -> Call:
+    if not obj.get("transcript_object") and isinstance(obj.get("transcript"), str):
+        c = call_from_text(obj["transcript"], obj.get("call_id") or "unknown")
+        return c
     turns = []
     for i, u in enumerate(obj.get("transcript_object") or []):
         words = u.get("words") or []
@@ -61,11 +90,14 @@ def call_from_retell(obj: dict) -> Call:
 
 
 def load_calls(path: str | Path) -> list:
-    """A Retell call JSON file, a JSON list of calls, or a folder of call JSON files."""
+    """A Retell call JSON file, a JSON list of calls, a .txt transcript, or a folder of them."""
     p = Path(path)
-    files = sorted(p.glob("*.json")) if p.is_dir() else [p]
+    files = sorted([*p.glob("*.json"), *p.glob("*.txt")]) if p.is_dir() else [p]
     calls = []
     for f in files:
+        if f.suffix.lower() == ".txt":
+            calls.append(call_from_text(f.read_text(), f.stem))
+            continue
         data = json.loads(f.read_text())
         for obj in data if isinstance(data, list) else [data]:
             calls.append(call_from_retell(obj))
