@@ -1,8 +1,8 @@
 # retell-call-qa
 
-Score every call your Retell voice agent takes, and see which moments to listen to first.
+Score every call your Retell or Vapi voice agent takes, and see which moments to listen to first.
 
-It reads Retell's own call format (`transcript_object` with word timings, the same JSON the get-call API and the `call_analyzed` webhook return) and checks three things:
+It reads Retell's own call format (`transcript_object` with word timings, the same JSON the get-call API and the `call_analyzed` webhook return), Vapi's call object (`artifact.messages`), or a plain `Agent:` / `Customer:` transcript, and checks three things:
 
 1. **Did it follow your sales process?** Each step in a rubric file (greeting, reason for the call, homeowner, address, active leak, insurance when there's storm damage, free inspection, a specific time slot, confirming the booking back). Every pass or fail points at the exact line that caused it.
 2. **Did it handle objections?** When the caller says "how much?", "I need to talk to my wife" or "call me back", the agent's very next turn has to acknowledge it *and* steer back to the appointment. Ignoring it, or giving in without steering, is flagged.
@@ -25,7 +25,10 @@ On your own calls, either point it at exported call JSON, or pull the latest str
 
 ```bash
 RETELL_API_KEY=... python3 -m callqa.cli --fetch 25 --out report.html
+VAPI_API_KEY=...   python3 -m callqa.cli --fetch-vapi 25 --out report.html
 ```
+
+A folder can mix Retell JSON, Vapi JSON and `.txt` transcripts; the format is detected per call. `samples/vapi/` has one of the demo calls in Vapi's format (`python3 samples/make_vapi_sample.py`), and it scores the same as the Retell version.
 
 Use your own script by copying `rubric/roofing_inbound.json` and editing the phrases (they're case-insensitive regular expressions).
 
@@ -44,11 +47,12 @@ The sample calls are invented for a fictional company. No real customer data.
 ## Design notes
 
 - The rubric checks are deliberately rule-based so every result is explainable and repeatable. For judgement calls (tone, empathy, whether an answer was actually correct) the next step is an LLM judge per step, keeping the same report.
-- Timing checks need word timestamps. Calls without them (including plain `.txt` transcripts with `Agent:` / `Customer:` lines) still get the sales and objection checks.
+- Vapi gives start and end times per message, not per word, so on Vapi calls the timing checks work at turn level (consecutive messages from the same speaker are merged). Retell gives word timings.
+- Timing checks need some timestamps. Calls without them (including plain `.txt` transcripts with `Agent:` / `Customer:` lines) still get the sales and objection checks.
 - Thresholds live at the top of `callqa/timing.py` (slow reply 1.5 s, dead air 3 s, cut-off 0.25 s, monologue 45 words).
 
 ## Tests
 
 ```bash
-uv run --with pytest pytest -q     # 22 tests
+uv run --with pytest pytest -q     # 28 tests
 ```

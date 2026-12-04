@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from callqa.load import call_from_retell, call_from_text, load_calls
+from callqa.load import call_from_retell, call_from_text, call_from_vapi, is_vapi, load_calls
 from callqa.rubric import check_objections, load_rubric, score_steps
 from callqa.score import fleet_summary, score_call
 from callqa.timing import timing_findings
@@ -62,6 +62,40 @@ def test_folder_with_txt(tmp_path):
     (tmp_path / "a.txt").write_text(PLAIN)
     [c] = load_calls(tmp_path)
     assert c.call_id == "a" and len(c.turns) == 3
+
+
+def vapi_msg(role, text, start, end, base=1796400000000):
+    return {"role": role, "message": text, "time": base + int(start * 1000),
+            "endTime": base + int(end * 1000), "secondsFromStart": start}
+
+
+def test_vapi_call_object():
+    c = call_from_vapi({"id": "v1", "artifact": {"messages": [
+        {"role": "system", "message": "You are Ava.", "time": 0, "secondsFromStart": 0},
+        vapi_msg("bot", "Thanks for calling Ridgeline Roofing.", 0.5, 2.0),
+        vapi_msg("user", "Hi, my roof", 3.0, 3.8),
+        vapi_msg("user", "is leaking.", 3.9, 4.6),
+        {"role": "tool_calls", "toolCalls": [], "time": 0, "secondsFromStart": 5},
+        vapi_msg("bot", "Sorry to hear that.", 9.0, 10.0),
+    ]}})
+    assert c.call_id == "v1" and [t.role for t in c.turns] == ["agent", "user", "agent"]
+    assert c.turns[1].text == "Hi, my roof is leaking." and c.turns[1].end == pytest.approx(4.6)
+    assert [f.check for f in timing_findings(c)] == ["dead air"]
+
+
+def test_vapi_detected_and_falls_back_to_transcript(tmp_path):
+    obj = {"id": "v2", "artifact": {"transcript": "AI: Thanks for calling.\nUser: How much is a roof?"}}
+    assert is_vapi(obj)
+    (tmp_path / "v.json").write_text(json.dumps(obj))
+    [c] = load_calls(tmp_path)
+    assert [t.role for t in c.turns] == ["agent", "user"]
+
+
+def test_vapi_sample_matches_retell_version():
+    retell = score_call(load_calls(ROOT / "samples" / "calls" / "call_03_talkover_deadair.json")[0], RUBRIC)
+    vapi = score_call(load_calls(ROOT / "samples" / "vapi")[0], RUBRIC)
+    assert vapi.score == retell.score
+    assert {f.check for f in vapi.timing} == {f.check for f in retell.timing}
 
 
 # --- timing ------------------------------------------------------------------
