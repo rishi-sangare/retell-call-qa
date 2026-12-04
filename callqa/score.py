@@ -38,7 +38,7 @@ def score_call(call, rubric) -> CallScore:
     worst = []
     for o in objections:
         if not o.handled:
-            worst.append((o.at, f"Caller objected ({o.kind.replace('_', ' ')}) and the agent {o.why}"))
+            worst.append((o.at, f"Caller objected ({o.kind.replace('_', ' ')}): agent {o.why}" if o.why != 'call ended with no answer' else f"Caller objected ({o.kind.replace('_', ' ')}) and the call ended with no answer"))
     for f in timing:
         if f.severity == "bad":
             worst.append((f.at, f"{f.check.capitalize()}: {f.detail}"))

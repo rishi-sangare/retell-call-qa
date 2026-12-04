@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from callqa.load import call_from_retell, load_calls
+from callqa.load import call_from_retell, call_from_text, load_calls
 from callqa.rubric import check_objections, load_rubric, score_steps
 from callqa.score import fleet_summary, score_call
 from callqa.timing import timing_findings
@@ -36,6 +36,32 @@ def test_turn_without_words_has_no_timing_findings():
     c = call_from_retell({"call_id": "x", "transcript_object": [
         {"role": "user", "content": "hi"}, {"role": "agent", "content": "hello"}]})
     assert timing_findings(c) == []
+
+
+PLAIN = """Agent: Thanks for calling Ridgeline Roofing, this is Ava. How can I help?
+Customer: Hi, how much for a new roof?
+the house is pretty big
+Agent: Totally fair question. The inspection is free, can we come take a look Thursday morning?
+"""
+
+
+def test_plain_text_transcript():
+    c = call_from_text(PLAIN, "t1")
+    assert [t.role for t in c.turns] == ["agent", "user", "agent"]
+    assert "pretty big" in c.turns[1].text
+    [o] = check_objections(c, RUBRIC)
+    assert o.handled and timing_findings(c) == []
+
+
+def test_retell_object_with_only_transcript_string():
+    c = call_from_retell({"call_id": "x", "transcript": PLAIN})
+    assert len(c.turns) == 3 and c.call_id == "x"
+
+
+def test_folder_with_txt(tmp_path):
+    (tmp_path / "a.txt").write_text(PLAIN)
+    [c] = load_calls(tmp_path)
+    assert c.call_id == "a" and len(c.turns) == 3
 
 
 # --- timing ------------------------------------------------------------------
